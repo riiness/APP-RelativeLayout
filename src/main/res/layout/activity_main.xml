@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#4caf50">
+
+   <EditText
+       android:id="@+id/edit_text_email"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:background="@color/white"
+       android:layout_marginTop="180dp"
+       android:layout_marginStart="16dp"
+       android:layout_marginEnd="16dp"
+       android:hint="e-mail"
+   />
+
+    <EditText
+        android:id="@+id/edit_text_senha"
+        android:layout_below="@+id/edit_text_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:hint="senha"
+        />
+
+
+
+    <Button
+        android:id="@+id/botao_cadastrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar"
+        android:layout_marginTop="120pt"
+        android:layout_marginLeft="90pt"
+        android:layout_marginRight="6pt"
+    />
+
+    <Button
+        android:id="@+id/botao_logar"
+        android:layout_below="@+id/botao_cadastrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar"
+        android:layout_marginTop="-20pt"
+        android:layout_marginLeft="6pt"
+        android:layout_marginRight="90pt"/>
+</RelativeLayout>
